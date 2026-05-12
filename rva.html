@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="body">
+    <p id="nama"></p>
+    <p id="kelas"></p>
+    <div id="tambahan"></div>
+    <script>
+        body = document.getElementById("body")
+        body.style.backgroundColor = "yellow";
+        paragraf = document.getElementById("nama");
+        paragraf.style.color = "pink";
+        paragraf.innerText = "nama : khalifah riva dewi";
+        paragraf.style.fontSize = "10px";
+        paragraf = document.getElementById("kelas");
+        paragraf.style.color = "red";
+        paragraf.innerText = "kelas : x pplg 3";
+        paragraf.style.fontSize = "15px";
+        paragraf = document.getElementById("tambahan");
+        paragraf.innerText = "selamat bergabung di smk yadika soreang";
+        paragraf.style.fontSize = "22px";
+
+
+
+
+         produk.forEach(item => {
+            document.write(`
+            <div class="card">
+                <div class="card-title">${item.nama}</div>
+                <h3>${item.harga}</h3>
+                <img src="${item.gambar}" alt="${item.nama}">
+                <div class="beli">beli</div>
+                <div class="beli.hover"></div>
+            </div>
+                `);
+        });
+        
+    </script>
+</body>
+</html>
